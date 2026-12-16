@@ -17,6 +17,7 @@ class StatusBar;
 class BaseNoteDifferenceWindow;
 class PianoKeyboard;
 class RegisterWindow;
+class AboutDialog;
 struct AsmEditorContext;
 void refreshAsmPreviewCallback(Fl_Widget*, void* data);
 
@@ -122,6 +123,7 @@ struct AsmEditorContext
 {
     BaseNoteDifferenceWindow* differenceWindow = nullptr;
     RegisterWindow* registerWindow = nullptr;
+    AboutDialog* aboutDialog = nullptr;
     AsmPreviewWindow* preview = nullptr;
     PianoRoll* roll = nullptr;
     PlaybackController* playback = nullptr;

@@ -6,6 +6,7 @@
 #include "BaseNoteDifferenceWindow.h"
 #include "KeyboardAudio.h"
 #include "RegisterWindow.h"
+#include "AboutDialog.h"
 
 void closeApplication(AsmEditorContext* context)
 {
@@ -23,6 +24,9 @@ void closeApplication(AsmEditorContext* context)
     // Close Registers Window.
     if (context && context->registerWindow)
         context->registerWindow->hide();
+
+    if (context && context->aboutDialog)
+        context->aboutDialog->hide();
 
     // Close Main Window.
     if (context && context->window)
@@ -70,6 +74,8 @@ MenuBarController::MenuBarController(int x, int y, int w, int h,
         this
     );
 
+    menuBar_.add("Help/About...", 0, aboutCallback, this);
+
     channelMenu_.addItems(menuBar_);
 
     context.menuBar = &menuBar_;
@@ -94,8 +100,22 @@ MenuBarController::~MenuBarController()
     delete registerWindow_;
     registerWindow_ = nullptr;
 
+    if (context_ && context_->aboutDialog == aboutDialog_)
+        context_->aboutDialog = nullptr;
+    delete aboutDialog_;
+    aboutDialog_ = nullptr;
+
     delete differenceWindow_;
     differenceWindow_ = nullptr;
+}
+
+void MenuBarController::aboutCallback(Fl_Widget*, void* data)
+{
+    auto* controller = static_cast<MenuBarController*>(data);
+    if (!controller) return;
+    if (!controller->aboutDialog_) controller->aboutDialog_ = new AboutDialog();
+    if (controller->context_) controller->context_->aboutDialog = controller->aboutDialog_;
+    controller->aboutDialog_->show();
 }
 
 void MenuBarController::registersCallback(
