@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{56B36139-326F-4C36-9704-567059407BE1}</ProjectGuid>
+    <RootNamespace>NESMegaManMusicEditor</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="$(SolutionDir)..\Dependencies.props" Condition="Exists('$(SolutionDir)..\Dependencies.props')" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)..\NES_SND_EMU;$(SolutionDir)..\NES_SND_EMU\nes_apu;$(SolutionDir)..\NES_SND_EMU\boost;$(FLTKRoot);$(FLTKRoot)\build;$(SDL3Root)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>fltkd.lib;gdi32.lib;user32.lib;gdiplus.lib;shell32.lib;ole32.lib;oleaut32.lib;comdlg32.lib;comctl32.lib;ws2_32.lib;winspool.lib;advapi32.lib;SDL3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(FLTKRoot)\build\lib\Debug;$(SDL3Root)\lib\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)..\NES_SND_EMU;$(SolutionDir)..\NES_SND_EMU\nes_apu;$(SolutionDir)..\NES_SND_EMU\boost;$(FLTKRoot);$(FLTKRoot)\build;$(SDL3Root)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(FLTKRoot)\build\lib\Release;$(SDL3Root)\lib\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>fltk.lib;gdi32.lib;user32.lib;gdiplus.lib;shell32.lib;ole32.lib;oleaut32.lib;comdlg32.lib;comctl32.lib;ws2_32.lib;winspool.lib;advapi32.lib;SDL3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)..\NES_SND_EMU;$(SolutionDir)..\NES_SND_EMU\nes_apu;$(SolutionDir)..\NES_SND_EMU\boost;$(FLTKRoot);$(FLTKRoot)\build;$(SDL3Root)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>fltkd.lib;gdi32.lib;user32.lib;gdiplus.lib;shell32.lib;ole32.lib;oleaut32.lib;comdlg32.lib;comctl32.lib;ws2_32.lib;winspool.lib;advapi32.lib;SDL3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(FLTKRoot)\build\lib\Debug;$(SDL3Root)\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(SolutionDir)..\NES_SND_EMU;$(SolutionDir)..\NES_SND_EMU\nes_apu;$(SolutionDir)..\NES_SND_EMU\boost;$(FLTKRoot);$(FLTKRoot)\build;$(SDL3Root)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>fltk.lib;gdi32.lib;user32.lib;gdiplus.lib;shell32.lib;ole32.lib;oleaut32.lib;comdlg32.lib;comctl32.lib;ws2_32.lib;winspool.lib;advapi32.lib;SDL3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(FLTKRoot)\build\lib\Release;$(SDL3Root)\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ApuPlaybackCore.cpp" />
+    <ClCompile Include="AsmEditor.cpp" />
+    <ClCompile Include="AsmEditorDocument.cpp" />
+    <ClCompile Include="AsmEditorPreview.cpp" />
+    <ClCompile Include="AsmParser.cpp" />
+    <ClCompile Include="AsmParserChannelTable.cpp" />
+    <ClCompile Include="AsmParserModulator.cpp" />
+    <ClCompile Include="AsmParserNotes.cpp" />
+    <ClCompile Include="AsmParserValidation.cpp" />
+    <ClCompile Include="AsmValidation.cpp" />
+    <ClCompile Include="AudioOutput.cpp" />
+    <ClCompile Include="AudioPlaybackEngine.cpp" />
+    <ClCompile Include="AudioPlaybackShared.cpp" />
+    <ClCompile Include="BaseNoteDifferenceWindow.cpp" />
+    <ClCompile Include="ChannelMenu.cpp" />
+    <ClCompile Include="KeyboardAudio.cpp" />
+    <ClCompile Include="KeyboardAudioRegisterLog.cpp" />
+    <ClCompile Include="KeyboardAudioTimeline.cpp" />
+    <ClCompile Include="KeyboardAudioWorker.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="MeasureRuler.cpp" />
+    <ClCompile Include="MenuBar.cpp" />
+    <ClCompile Include="MusicTemplate.cpp" />
+    <ClCompile Include="NoteDifferenceReport.cpp" />
+    <ClCompile Include="PianoKeyboard.cpp" />
+    <ClCompile Include="PianoRoll.cpp" />
+    <ClCompile Include="Playback.cpp" />
+    <ClCompile Include="PlaybackLifecycle.cpp" />
+    <ClCompile Include="PlaybackNoteEvents.cpp" />
+    <ClCompile Include="PlaybackTimeline.cpp" />
+    <ClCompile Include="PlaybackWorker.cpp" />
+    <ClCompile Include="RegisterMonitor.cpp" />
+    <ClCompile Include="RegisterWindow.cpp" />
+    <ClCompile Include="StatusBar.cpp" />
+    <ClCompile Include="AsmParserLoopExpansion.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_assert.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_asyncio.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_atomic.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_audio.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_begin_code.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_bits.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_blendmode.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_camera.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_clipboard.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_close_code.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_copying.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_cpuinfo.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_dialog.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_dlopennote.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_egl.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_endian.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_error.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_events.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_filesystem.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_gamepad.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_gpu.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_guid.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_haptic.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_hidapi.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_hints.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_init.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_intrin.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_iostream.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_joystick.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_keyboard.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_keycode.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_loadso.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_locale.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_log.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_main.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_main_impl.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_messagebox.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_metal.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_misc.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_mouse.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_mutex.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_oldnames.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengl.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_gl2.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_gl2ext.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_gl2platform.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_khrplatform.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengl_glext.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_pen.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_pixels.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_platform.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_platform_defines.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_power.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_process.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_properties.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_rect.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_render.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_revision.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_scancode.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_sensor.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_stdinc.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_storage.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_surface.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_system.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_assert.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_common.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_compare.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_crc32.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_font.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_fuzzer.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_harness.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_log.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_md5.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_memory.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_thread.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_time.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_timer.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_touch.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_tray.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_version.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_video.h" />
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_vulkan.h" />
+    <ClInclude Include="ApuPlaybackCore.h" />
+    <ClInclude Include="AsmEditor.h" />
+    <ClInclude Include="AsmEditorInternal.h" />
+    <ClInclude Include="AsmLabelUtils.h" />
+    <ClInclude Include="AsmParser.h" />
+    <ClInclude Include="AsmParserInternal.h" />
+    <ClInclude Include="AudioOutput.h" />
+    <ClInclude Include="AudioPlaybackEngine.h" />
+    <ClInclude Include="AudioPlaybackShared.h" />
+    <ClInclude Include="BaseNoteDifferenceWindow.h" />
+    <ClInclude Include="ChannelMenu.h" />
+    <ClInclude Include="KeyboardAudio.h" />
+    <ClInclude Include="MeasureRuler.h" />
+    <ClInclude Include="MenuBar.h" />
+    <ClInclude Include="MusicTemplate.h" />
+    <ClInclude Include="NoteDifferenceReport.h" />
+    <ClInclude Include="PcmRingBuffer.h" />
+    <ClInclude Include="PianoKeyboard.h" />
+    <ClInclude Include="PianoRoll.h" />
+    <ClInclude Include="Playback.h" />
+    <ClInclude Include="PlaybackDocumentSnapshot.h" />
+    <ClInclude Include="PlaybackInternal.h" />
+    <ClInclude Include="PlaybackMetadata.h" />
+    <ClInclude Include="PlaybackNoteState.h" />
+    <ClInclude Include="PlaybackWorker.h" />
+    <ClInclude Include="RegisterMonitor.h" />
+    <ClInclude Include="RegisterWindow.h" />
+    <ClInclude Include="SafeInteger.h" />
+    <ClInclude Include="StatusBar.h" />
+    <ClInclude Include="TimelineRequestState.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NES_SND_EMU\NES_SND_EMU.vcxproj">
+      <Project>{290146c0-665b-41bc-865a-b7e1816169cf}</Project>
+    </ProjectReference>
+  </ItemGroup>
+
+  <PropertyGroup Condition="'$(Platform)'=='Win32'">
+    <SDL3Arch>x86</SDL3Arch>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)'=='x64'">
+    <SDL3Arch>x64</SDL3Arch>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <PostBuildEvent>
+      <Command>if not exist "$(SDL3Root)\lib\$(SDL3Arch)\SDL3.dll" (echo ERROR: SDL3.dll not found at $(SDL3Root)\lib\$(SDL3Arch)\SDL3.dll &amp; exit /b 1)
+copy /Y "$(SDL3Root)\lib\$(SDL3Arch)\SDL3.dll" "$(OutDir)SDL3.dll"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

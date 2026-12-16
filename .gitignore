@@ -1,0 +1,25 @@
+# Local dependency paths (create from Dependencies.props.example)
+Dependencies.props
+
+# Visual Studio user state
+.vs/
+*.suo
+*.user
+
+# Build outputs
+**/Debug/
+**/Release/
+**/x86/
+**/x64/
+**/Win32/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.pch
+*.tlog/
+*.lastbuildstate
+*.VC.db
+*.VC.VC.opendb

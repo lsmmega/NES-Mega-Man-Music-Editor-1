@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="SDL">
+      <UniqueIdentifier>{c365bcc2-9e69-4c5b-920e-cd07ea20ba16}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PianoKeyboard.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PianoRoll.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmParser.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MeasureRuler.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmEditor.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MusicTemplate.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ChannelMenu.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Playback.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuBar.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="StatusBar.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseNoteDifferenceWindow.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmValidation.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="NoteDifferenceReport.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyboardAudio.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RegisterWindow.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PlaybackLifecycle.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PlaybackTimeline.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PlaybackNoteEvents.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmEditorDocument.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmEditorPreview.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmParserChannelTable.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmParserLoopExpansion.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmParserModulator.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmParserValidation.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AsmParserNotes.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RegisterMonitor.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AudioOutput.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ApuPlaybackCore.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AudioPlaybackEngine.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PlaybackWorker.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyboardAudioTimeline.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyboardAudioWorker.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyboardAudioRegisterLog.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AudioPlaybackShared.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PianoKeyboard.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PianoRoll.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AsmParser.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MeasureRuler.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AsmEditor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MusicTemplate.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ChannelMenu.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Playback.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuBar.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="StatusBar.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseNoteDifferenceWindow.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="NoteDifferenceReport.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SafeInteger.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AsmLabelUtils.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyboardAudio.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RegisterWindow.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_audio.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_assert.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_asyncio.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_atomic.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_begin_code.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_bits.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_blendmode.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_camera.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_clipboard.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_close_code.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_copying.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_cpuinfo.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_dialog.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_dlopennote.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_egl.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_endian.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_error.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_events.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_filesystem.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_gamepad.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_gpu.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_guid.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_haptic.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_hidapi.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_hints.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_init.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_intrin.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_iostream.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_joystick.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_keyboard.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_keycode.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_loadso.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_locale.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_log.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_main.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_main_impl.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_messagebox.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_metal.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_misc.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_mouse.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_mutex.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_oldnames.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengl.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengl_glext.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_gl2.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_gl2ext.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_gl2platform.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_opengles2_khrplatform.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_pen.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_pixels.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_platform.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_platform_defines.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_power.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_process.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_properties.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_rect.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_render.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_revision.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_scancode.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_sensor.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_stdinc.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_storage.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_surface.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_system.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_assert.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_common.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_compare.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_crc32.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_font.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_fuzzer.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_harness.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_log.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_md5.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_test_memory.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_thread.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_time.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_timer.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_touch.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_tray.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_version.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_video.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_vulkan.h">
+      <Filter>SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="PlaybackInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AsmEditorInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AsmParserInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PcmRingBuffer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RegisterMonitor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TimelineRequestState.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AudioOutput.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ApuPlaybackCore.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AudioPlaybackEngine.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PlaybackWorker.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PlaybackMetadata.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PlaybackDocumentSnapshot.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PlaybackNoteState.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AudioPlaybackShared.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

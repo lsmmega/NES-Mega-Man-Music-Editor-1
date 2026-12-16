@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../NES_SND_EMU/NES_SND_EMU.vcxproj" Id="290146c0-665b-41bc-865a-b7e1816169cf" />
+  <Project Path="NES Mega Man Music Editor 1.vcxproj" Id="56b36139-326f-4c36-9704-567059407be1" />
+</Solution>
