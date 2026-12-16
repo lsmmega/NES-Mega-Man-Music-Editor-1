@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <!-- Copy this file to Dependencies.props and edit the paths for your machine. -->
-  <PropertyGroup>
-    <FLTKRoot Condition="'$(Platform)' == 'Win32'">C:\Libraries\fltk-x86</FLTKRoot>
-    <FLTKRoot Condition="'$(Platform)' == 'x64'">C:\Libraries\fltk-x64</FLTKRoot>
-    <SDL3Root>C:\Libraries\SDL3</SDL3Root>
-  </PropertyGroup>
-</Project>
