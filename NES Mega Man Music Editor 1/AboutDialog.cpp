@@ -6,7 +6,7 @@
 namespace {
 constexpr const char* kAboutHtml = R"html(
 <html><body>
-<h2>NES Mega Man Music Editor</h2>
+<h2>NES Mega Man Music Editor 1</h2>
 <p>Third-party software acknowledgements and license information.</p>
 <h3>FLTK 1.4.5</h3>
 <p>This application is based in part on the work of the <a href="https://www.fltk.org/">FLTK project</a>.</p>
@@ -30,10 +30,10 @@ constexpr const char* kAboutHtml = R"html(
 <p>See THIRD_PARTY_NOTICES.md in the source repository for additional details.</p>
 </body></html>)html";
 }
-AboutDialog::AboutDialog() : Fl_Double_Window(650, 520, "About NES Mega Man Music Editor")
+AboutDialog::AboutDialog() : Fl_Double_Window(650, 520, "About NES Mega Man Music Editor 1")
 {
     begin();
-    auto* title = new Fl_Box(20, 12, 610, 32, "NES Mega Man Music Editor");
+    auto* title = new Fl_Box(20, 12, 610, 32, "NES Mega Man Music Editor 1");
     title->labelfont(FL_BOLD); title->labelsize(20); title->align(FL_ALIGN_CENTER | FL_ALIGN_INSIDE);
     auto* view = new Fl_Help_View(20, 55, 610, 395);
     view->value(kAboutHtml); view->textsize(13); view->textfont(FL_HELVETICA);

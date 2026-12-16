@@ -318,7 +318,7 @@ int main()
     MainWindow window(
         800,
         600,
-        "NES Mega Man Music Editor 1"
+        "NES Mega Man Music Editor 1 1"
     );
 
    // 实时键盘音频初始化失败时，编辑器仍然正常启动。
