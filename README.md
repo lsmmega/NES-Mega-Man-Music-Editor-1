@@ -69,6 +69,13 @@ The SDL3 runtime DLL must be present beside the generated executable. The
 post-build step performs this copy automatically from the configured SDL3
 installation.
 
+## AI Contributions
+
+ChatGPT (OpenAI) was used as an AI assistant during the development workflow
+to help with technical discussions, troubleshooting, and project documentation.
+The project maintainer is responsible for reviewing, validating, and deciding
+whether to accept any AI-assisted suggestions or changes.
+
 ## Third-party licensing
 
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and the license file
