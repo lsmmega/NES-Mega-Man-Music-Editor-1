@@ -172,6 +172,7 @@
     <ClCompile Include="AudioOutput.cpp" />
     <ClCompile Include="AudioPlaybackEngine.cpp" />
     <ClCompile Include="AudioPlaybackShared.cpp" />
+    <ClCompile Include="AboutDialog.cpp" />
     <ClCompile Include="BaseNoteDifferenceWindow.cpp" />
     <ClCompile Include="ChannelMenu.cpp" />
     <ClCompile Include="KeyboardAudio.cpp" />
@@ -282,6 +283,7 @@
     <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_version.h" />
     <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_video.h" />
     <ClInclude Include="$(SDL3Root)\include\SDL3\SDL_vulkan.h" />
+    <ClInclude Include="AboutDialog.h" />
     <ClInclude Include="ApuPlaybackCore.h" />
     <ClInclude Include="AsmEditor.h" />
     <ClInclude Include="AsmEditorInternal.h" />

@@ -9,6 +9,7 @@ class PlaybackController;
 class BaseNoteDifferenceWindow;
 class KeyboardAudio;
 class RegisterWindow;
+class AboutDialog;
 
 // Shared application exit handler.
 void closeApplication(AsmEditorContext* context);
@@ -29,6 +30,7 @@ public:
 
 private:
     static void exitCallback(Fl_Widget* widget, void* data);
+    static void aboutCallback(Fl_Widget* widget, void* data);
 
     static void baseNoteDifferenceCallback(
         Fl_Widget* widget,
@@ -47,6 +49,7 @@ private:
 
     BaseNoteDifferenceWindow* differenceWindow_ = nullptr;
     RegisterWindow* registerWindow_ = nullptr;
+    AboutDialog* aboutDialog_ = nullptr;
     PlaybackController* playback_ = nullptr;
     KeyboardAudio* audio_ = nullptr;
 };

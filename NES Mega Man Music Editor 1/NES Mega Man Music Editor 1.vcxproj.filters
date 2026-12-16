@@ -51,6 +51,9 @@
     <ClCompile Include="StatusBar.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="AboutDialog.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
     <ClCompile Include="BaseNoteDifferenceWindow.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
@@ -125,6 +128,9 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AboutDialog.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
     <ClInclude Include="PianoKeyboard.h">
       <Filter>头文件</Filter>
     </ClInclude>
